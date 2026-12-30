@@ -115,8 +115,8 @@ npm run skills:install
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/justbyteadmin/vibe-board-public.git
-   cd vibe-board-public
+   git clone https://github.com/justbyteadmin/agy-vibe-board.git
+   cd agy-vibe-board
    ```
 
 2. **Install dependencies and build**
