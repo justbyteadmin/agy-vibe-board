@@ -1,0 +1,22 @@
+{
+  "name": "vibe-board-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "test": "npm test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build --workspace=@vibeboard/shared && npm run build --workspace=@vibeboard/vault-store && npm run build --workspace=@vibeboard/agy-plugin",
+    "plugin:install": "node apps/agy-plugin/scripts/install_plugin.mjs",
+    "skills:install": "node scripts/install_skills.mjs",
+    "audit:public": "node scripts/audit_public_mirror.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vitest": "^3.1.1"
+  }
+}

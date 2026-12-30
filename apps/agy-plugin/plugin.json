@@ -1,0 +1,11 @@
+{
+  "name": "vibeboard",
+  "displayName": "VibeBoard",
+  "description": "Connect Antigravity to VibeBoard Studio to browse boards, claim tickets, pull hydrated specs, and post 4-line Handoff Deltas.",
+  "version": "0.1.0",
+  "suggestedPrompts": [
+    "Open the VibeBoard pane and list my projects",
+    "Show ready tasks in VibeBoard and claim the next ticket",
+    "Get the hydrated ticket spec for the current task"
+  ]
+}

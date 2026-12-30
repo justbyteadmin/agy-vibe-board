@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "vibeboard": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/dist/server.js"],
+      "env": {
+        "VIBEBOARD_PLUGIN_DATA": "${PLUGIN_DATA}"
+      }
+    }
+  }
+}

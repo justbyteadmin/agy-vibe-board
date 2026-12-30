@@ -1,0 +1,17 @@
+node_modules/
+dist/
+.env
+.env.*
+!.env.example
+config.json
+!config.example.json
+*.local.json
+*.local.md
+.vibeboard-agy-plugin/
+*.log
+npm-debug.log*
+.DS_Store
+coverage/
+.vite/
+tmp/
+.tmp/
