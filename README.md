@@ -1,7 +1,13 @@
-# VibeBoard Studio
+<p align="center">
+  <img src="apps/agy-plugin/assets/logo.svg" alt="VibeBoard Studio" width="88" />
+</p>
 
-A **100% local** Obsidian-vault Kanban board, dependency blocker graph, and autonomous multi-agent delivery studio for **Google Antigravity**.  
-No cloud worker, no database, no API keys — just plain Markdown notes in your Obsidian vault and a local MCP side pane.
+<h1 align="center">VibeBoard Studio</h1>
+
+<p align="center">
+  A <strong>100% local</strong> Obsidian-vault Kanban board, dependency blocker graph, and autonomous multi-agent delivery studio for <strong>Google Antigravity</strong>.<br />
+  No cloud worker, no database, no API keys — just plain Markdown notes in your Obsidian vault and a local MCP side pane.
+</p>
 
 ![VibeBoard Studio Board Overview](docs/images/board-overview.png)
 

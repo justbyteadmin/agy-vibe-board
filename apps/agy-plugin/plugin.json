@@ -1,6 +1,7 @@
 {
   "name": "vibeboard",
   "displayName": "VibeBoard",
+  "logo": "assets/logo.svg",
   "description": "Connect Antigravity to VibeBoard Studio to browse boards, claim tickets, pull hydrated specs, and post 4-line Handoff Deltas.",
   "version": "0.1.0",
   "suggestedPrompts": [
